@@ -54,6 +54,9 @@ strong{color:var(--cream)}
   font-size:1.3rem;line-height:1.05;text-transform:uppercase;letter-spacing:.03em;color:var(--gold-bright);
 }
 .brand small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:.2rem}
+.brand-logo-img{height:56px;width:auto;flex:0 0 auto}
+.footer-logo-img{height:64px;width:auto;margin-bottom:.6rem}
+@media(max-width:640px){.brand-logo-img{height:44px}}
 .site-nav{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
 .site-nav a{
   color:var(--cream);text-decoration:none;font-family:var(--display);
